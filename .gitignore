@@ -1,0 +1,35 @@
+﻿# Videos and large outputs
+videos/
+output/
+*.mp4
+*.avi
+
+# Dataset (re-downloadable via setup.py)
+Bowling-Pin-Detection--1/
+bowling-pin-detection-1/
+
+# YOLO training runs (weights are large - store separately if needed)
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Roboflow API key (never commit this)
+.env
