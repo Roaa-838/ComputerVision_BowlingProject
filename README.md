@@ -1,5 +1,4 @@
-# 🎳 Bowling Pin Detection & Scoring System
-> DSAI 352 — Computer Vision Final Project | Zewail City
+# Bowling Pin Detection & Scoring System
 
 A computer vision pipeline that processes a bowling video, detects when each pin falls, annotates the output video with visual markers and timestamps, and reports the total score across all rounds.
 
@@ -11,10 +10,10 @@ A computer vision pipeline that processes a bowling video, detects when each pin
 |--------|-------|
 | Raw bowling video | Annotated video with per-pin fall timestamps, round detection, and final score |
 
-- ✅ Green circle = standing pin  
-- 🔴 Red circle + timestamp = fallen pin  
-- 🟡 "PINSETTER" label = round boundary detected  
-- 📊 Final overlay = total time + total pins knocked down  
+- Green circle = standing pin  
+- Red circle + timestamp = fallen pin  
+- "PINSETTER" label = round boundary detected  
+- Final overlay = total time + total pins knocked down  
 
 ---
 
