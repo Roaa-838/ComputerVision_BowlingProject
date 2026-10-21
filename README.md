@@ -174,14 +174,3 @@ numpy
 ```
 
 Python 3.11 | Tested on Windows 10
-
----
-
-## Team
-
-| Name | Role |
-|------|------|
-| [Your Name] | CV pipeline, training, tracking |
-| [Teammate Name] | Video collection, evaluation |
-
-Zewail City of Science and Technology — DSAI 352 Computer Vision, Spring 2025
