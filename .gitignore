@@ -1,4 +1,4 @@
-﻿# Videos and large outputs
+# Videos and large outputs
 videos/
 output/
 *.mp4
@@ -33,3 +33,10 @@ Thumbs.db
 
 # Roboflow API key (never commit this)
 .env
+
+.env.*
+!.env.example
+.venv/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
